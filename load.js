@@ -195,6 +195,20 @@ function loadProject(name) {
         return;
     }*/
 
+    const ratatouille = {
+        title: 'Ratatouille',
+        desc: 'Simple recipe app',
+        tags: ["web", "ts", "angular", "html/css"],
+        fullDesc: 'Simple app to track my own recipes',
+        links: {
+            website: 'https://ratatouille.noahschuette.de/',
+            website_name: 'ratatouille.noahschuette.de',
+            repo: null,
+        },
+        src: 'https://ratatouille.noahschuette.de/assets/logo_hat.png',
+        status: 'finished'
+    }
+
     const ratenowcrylater = {
         title : "RATE NOW CRY LATER",
         desc : "Music rating blog",
@@ -268,6 +282,8 @@ function loadProject(name) {
         buildProjectPage(smashteroid);
     } else if (name === "ratenowcrylater") {
         buildProjectPage(ratenowcrylater);
+    } else if (name === 'ratatouille') {
+        buildProjectPage(ratatouille)
     } else {
         console.error("Unknown project: " + name);
         return;
